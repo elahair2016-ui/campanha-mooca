@@ -1,0 +1,6 @@
+{
+  "name": "Edifício Vértice — Apartamentos à Venda",
+  "description": "Apartamentos de 2 e 3 suítes de 118 m² a 228 m² nos Jardins, São Paulo. Conheça as plantas, áreas de lazer no rooftop e manifeste seu interesse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
